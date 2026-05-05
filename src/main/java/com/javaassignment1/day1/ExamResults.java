@@ -1,5 +1,5 @@
 package com.javaassignment1.day1;
-import java.util.*;
+import java.util.Scanner;
 
 public class ExamResults {
 	    public static void main(String[] args) {

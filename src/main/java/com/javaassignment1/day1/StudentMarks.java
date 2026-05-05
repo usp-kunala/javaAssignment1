@@ -2,7 +2,7 @@ package com.javaassignment1.day1;
 
 public class StudentMarks {
 	public static void main(String[] args) {
-        int[] marks={90,70,60,40,50};
+        int[] marks={90,70,100,40,50};
         int sum=0, max = marks[0];
      
         for(int i : marks){

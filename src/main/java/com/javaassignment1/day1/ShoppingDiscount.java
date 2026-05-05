@@ -6,7 +6,8 @@ public class ShoppingDiscount {
 	    public static void main(String[] args) {
 	        Scanner sc = new Scanner(System.in);
 	        int purchaseAmnt= sc.nextInt();
-	        double discount;
+	        double discount=0;
+	      
 	        if(purchaseAmnt>=5000){
 	            System.out.println("discount is 30%");
 	            discount=purchaseAmnt*0.30;
@@ -25,6 +26,8 @@ public class ShoppingDiscount {
 	        else{
 	            System.out.println("no discount");
 	        }
+	        double totalAmnt=purchaseAmnt-discount;
+	        System.out.println("Total: " +totalAmnt);
 	    }
 	
 
